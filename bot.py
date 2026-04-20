@@ -25,7 +25,7 @@ from telegram.ext import (Application, CallbackQueryHandler, CommandHandler,
                           filters)
 
 # ------------------ CONFIGURATION ------------------
-BOT_TOKEN = '8369099717:AAEe7xSwUJXgCxNQ_xBNK3N7e_9lN3xSDT4'
+BOT_TOKEN = '8369099717:AAHfzqFruC_mM1dROrlpwPcTTbWZEV5zllg'
 PRIMARY_ADMIN_USERNAME = 'ikilwaXR'
 
 # ------------------ PATHS ------------------
